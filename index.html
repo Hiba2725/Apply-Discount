@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Product List Manager</title>
+   <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h2>Product List Manager</h2>
+
+  <input type="text" id="productName" placeholder="Product Name">
+  <input type="number" id="productPrice" placeholder="Price">
+  <button onclick="addProduct()">Add Product</button>
+
+  <button onclick="applyDiscount()">Apply 10% Discount to 'oil'</button>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Product Name</th>
+        <th>Price (Rs)</th>
+      </tr>
+    </thead>
+    <tbody id="productTable"></tbody>
+  </table>
+
+  
+
+  <script src="script.js"></script>
+
+</body>
+</html>
